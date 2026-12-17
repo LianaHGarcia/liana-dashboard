@@ -1,0 +1,1 @@
+{"name": "Liana Personal Dashboard", "short_name": "Liana", "start_url": "./index.html", "scope": "./", "display": "standalone", "background_color": "#f5eddf", "theme_color": "#541624", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
